@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QR</title>
+  </head>
+  <body>
+    <font face="Calibri">
+      <div style="text-align: center">
+        <h2>QR Code</h2>
+
+        <div>
+          <input
+            id="input"
+            type="text"
+            placeholder="Enter URL"
+            style="width: 30%"
+          />
+          <button id="button" type="button">Generate</button>
+        </div>
+
+        <img id="image" />
+
+        <div style="margin-top: 20px">
+          <button id="download-button" type="button" style="display: none">
+            Download
+          </button>
+        </div>
+      </div>
+    </font>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/qrcode/1.4.4/qrcode.js"
+      integrity="sha512-oxrVyBhqnzQ0BzuM0A/6dEIk0alz0p4SpDRaWvtuUoarIc8rnL5lVniHG5Dp21MRFojcQcmKHjaskNXhSaUPPw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script src="script.js"></script>
+  </body>
+</html>
